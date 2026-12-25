@@ -2,6 +2,8 @@
 
 <img src="docs/assets/hero.svg" width="100%" alt="Zyvor Edge Stack: one map of the edge line. A landing page and cross-product contract checks.">
 
+<p align="center"><b>Seven edge products, one page that shows who owns what and a CI job that keeps the wiring honest.</b></p>
+
 [![Suite CI](https://github.com/zyvorai/edge-stack/actions/workflows/suite-ci.yml/badge.svg)](https://github.com/zyvorai/edge-stack/actions/workflows/suite-ci.yml)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
@@ -27,14 +29,50 @@ make ci
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **One map** | What each product owns, the data paths between them, lab ports and ownership. [How they fit](docs/HOW_THEY_FIT.md) |
-| **A: Device Agent to Yard** | Bearer gate, inventory and sensors pull, ingest answers 202. |
-| **B: Nodra to Yard** | Devices and twins join, OTA campaign list, numeric observations ingest. |
-| **C: Fleet to Yard** | Sites, rollouts and OTA devices in the lifecycle summary shape. |
-| **D: relay-pubsub** | Documented backends, including the honest `grpc` scaffold. |
-| **Stated limits** | Suite CI does not cover full builds, RAUC flashing, Fleet HA or live lab hosts. [Suite CI](docs/SUITE_CI.md) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**One map**<br>
+What each product owns, the data paths between them, lab ports and ownership. [How they fit](docs/HOW_THEY_FIT.md)
+
+</td>
+<td width="50%" valign="top">
+
+**A: Device Agent to Yard**<br>
+Bearer gate, inventory and sensors pull, ingest answers 202.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**B: Nodra to Yard**<br>
+Devices and twins join, OTA campaign list, numeric observations ingest.
+
+</td>
+<td width="50%" valign="top">
+
+**C: Fleet to Yard**<br>
+Sites, rollouts and OTA devices in the lifecycle summary shape.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**D: relay-pubsub**<br>
+Documented backends, including the honest `grpc` scaffold.
+
+</td>
+<td width="50%" valign="top">
+
+**Stated limits**<br>
+Suite CI does not cover full builds, RAUC flashing, Fleet HA or live lab hosts. [Suite CI](docs/SUITE_CI.md)
+
+</td>
+</tr>
+</table>
 
 Yard never replaces Nodra, Fleet or OTA. It pulls what they already own and shows it as assets, observations and integration status.
 
