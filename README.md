@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/social/edge-stack-banner-dark.png">
-  <img src="docs/social/edge-stack-banner-light.png" width="840" alt="Zyvor Edge Stack: one map of the edge line. A landing page and cross-product contract checks.">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="Zyvor Edge Stack: one map of the edge line. A landing page and cross-product contract checks.">
 
 [![Suite CI](https://github.com/zyvorai/edge-stack/actions/workflows/suite-ci.yml/badge.svg)](https://github.com/zyvorai/edge-stack/actions/workflows/suite-ci.yml)
 [![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
